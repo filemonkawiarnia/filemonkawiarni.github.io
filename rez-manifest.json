@@ -5,7 +5,7 @@
  "start_url": "/rez.html",
  "scope": "/",
  "display": "standalone",
- "orientation": "portrait",
+ "orientation": "any",
  "background_color": "#2C3E6A",
  "theme_color": "#2C3E6A",
  "icons": [
